@@ -1,0 +1,62 @@
+{
+  "slide_layouts": {
+    "title_slide": {
+      "title": {
+        "x": 1,
+        "y": 2,
+        "width": 8,
+        "height": 1.5,
+        "font_size": 44,
+        "bold": true
+      },
+      "subtitle": {
+        "x": 1,
+        "y": 4,
+        "width": 8,
+        "height": 1,
+        "font_size": 24
+      }
+    },
+    "content_slide": {
+      "title": {
+        "x": 0.5,
+        "y": 0.5,
+        "width": 9,
+        "height": 1,
+        "font_size": 32,
+        "bold": true
+      },
+      "content": {
+        "x": 1,
+        "y": 1.5,
+        "width": 7,
+        "height": 5,
+        "font_size": 18
+      }
+    },
+    "two_column_slide": {
+      "title": {
+        "x": 0.5,
+        "y": 0.5,
+        "width": 9,
+        "height": 1,
+        "font_size": 32,
+        "bold": true
+      },
+      "left_column": {
+        "x": 0.5,
+        "y": 1.5,
+        "width": 4,
+        "height": 5,
+        "font_size": 16
+      },
+      "right_column": {
+        "x": 5,
+        "y": 1.5,
+        "width": 4,
+        "height": 5,
+        "font_size": 16
+      }
+    }
+  }
+}
